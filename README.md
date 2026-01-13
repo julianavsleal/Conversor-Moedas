@@ -40,10 +40,17 @@ Ele utiliza a [ExchangeRate API](https://www.exchangerate-api.com/) para obter c
 ---
 
 ## ▶️ Como executar
-1. Clone o repositório:
+Clone o repositório:
 ```bash
 git clone https://github.com/julianavsleal/Conversor-Moedas.git
 cd conversor-moedas
+
+````
+---
+
+## 🖥️ Exemplo de uso
+
+![Menu do Conversor de Moedas](img.png)
 
 
 
